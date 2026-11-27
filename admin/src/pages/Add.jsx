@@ -143,6 +143,7 @@ const Add = ({ token }) => {
         <p className="mb-2">Product description:</p>
         <textarea
           onChange={(e) => setDescription(e.target.value)}
+          value={description}   //that line was addedd by anitgravity agent.
           className="w-full max-w-[500px] px-3 py-2"
           type="text"
           placeholder="Write content here"
@@ -202,9 +203,8 @@ const Add = ({ token }) => {
             }
           >
             <p
-              className={`${
-                sizes.includes("S") ? "bg-black" : "bg-slate-200"
-              } px-3 py-1 cursor-pointer`}
+              className={`${sizes.includes("S") ? "bg-black" : "bg-slate-200"
+                } px-3 py-1 cursor-pointer`}
             >
               S
             </p>
@@ -220,9 +220,8 @@ const Add = ({ token }) => {
             }
           >
             <p
-              className={`${
-                sizes.includes("M") ? "bg-black" : "bg-slate-200"
-              } px-3 py-1 cursor-pointer`}
+              className={`${sizes.includes("M") ? "bg-black" : "bg-slate-200"
+                } px-3 py-1 cursor-pointer`}
             >
               M
             </p>
@@ -238,9 +237,8 @@ const Add = ({ token }) => {
             }
           >
             <p
-              className={`${
-                sizes.includes("L") ? "bg-black" : "bg-slate-200"
-              } px-3 py-1 cursor-pointer`}
+              className={`${sizes.includes("L") ? "bg-black" : "bg-slate-200"
+                } px-3 py-1 cursor-pointer`}
             >
               L
             </p>
@@ -256,9 +254,8 @@ const Add = ({ token }) => {
             }
           >
             <p
-              className={`${
-                sizes.includes("XL") ? "bg-black" : "bg-slate-200"
-              } px-3 py-1 cursor-pointer`}
+              className={`${sizes.includes("XL") ? "bg-black" : "bg-slate-200"
+                } px-3 py-1 cursor-pointer`}
             >
               XL
             </p>
@@ -274,9 +271,8 @@ const Add = ({ token }) => {
             }
           >
             <p
-              className={`${
-                sizes.includes("XXL") ? "bg-black" : "bg-slate-200"
-              } px-3 py-1 cursor-pointer`}
+              className={`${sizes.includes("XXL") ? "bg-black" : "bg-slate-200"
+                } px-3 py-1 cursor-pointer`}
             >
               XXL
             </p>
