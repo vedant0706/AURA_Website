@@ -143,7 +143,7 @@ const Add = ({ token }) => {
         <p className="mb-2">Product description:</p>
         <textarea
           onChange={(e) => setDescription(e.target.value)}
-          value={description}   //that line was addedd by anitgravity agent.
+          value={description}   //that line was addedd by anitgravity agent
           className="w-full max-w-[500px] px-3 py-2"
           type="text"
           placeholder="Write content here"
